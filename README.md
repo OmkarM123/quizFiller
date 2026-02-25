@@ -1,7 +1,5 @@
 # Quiz Filler
 
-#### Video Demo:  https://youtu.be/dQvtrKhTgzg
-
 #### Description:
 
 Quiz Filler is a Chrome extension that analyzes Google Forms and automatically generates accurate answers using Google's Gemini AI models. The extension is designed to reduce the effort required to answer large or repetitive quizzes by scanning the structure of a form, understanding different question types, and presenting AI-generated answers directly within the form interface.
